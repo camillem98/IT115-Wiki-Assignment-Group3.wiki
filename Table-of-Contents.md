@@ -4,8 +4,7 @@
 
 ### Topic 2
 
-### Topic 3
-
+### [History of Machine Learning](https://github.com/camillem98/IT115-Wiki-Assignment-Group3/wiki/History-of-Machine-Language)
 ### Topic 4
 
 ### Topic 5
