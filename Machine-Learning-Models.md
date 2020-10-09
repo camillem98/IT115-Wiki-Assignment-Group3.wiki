@@ -1,4 +1,5 @@
 # Machine Learning Models
+### **Hien Nguyen**
 ***
 
 _The goal of developing models in machine learning is trained on some training data and then can process additional data to make predictions. It is more abstract than an architectural model, but it is the same idea: a distilled representation of a greater picture. Various types of models have been used and researched for machine learning systems._
