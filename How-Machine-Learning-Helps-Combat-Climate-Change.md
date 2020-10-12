@@ -1,3 +1,5 @@
+### _by Gift Homsaen_
+
 > **Climate change has been the most discussed problems that needs effective solutions and cooperation worldwide. Technology like machine learning is one of the most powerful tools used for the solutions. According to [Jackie Snow](https://www.nationalgeographic.com/environment/2019/07/artificial-intelligence-climate-change/#close), National Geographic journalist, here are a few examples of how machine learning can help combat climate change.**
 
 ## More in-depth climate prediction
