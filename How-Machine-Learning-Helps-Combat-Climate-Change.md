@@ -6,4 +6,4 @@ Machine learning can be integrated with [climate informatics](http://climateinfo
 ## Help locate carbondioxide
 An example of this application is Carbon Tracker, which uses satellite imagery to monitor coal plant emission with a goal to prevent new coal plants from being built by 2020. Machine learning will help analyze images of power plants to get updates on emissions. It can even help detect a plant's impact by gathering data of infrastructure and electricity use. Eventually, Carbon Tracker helps identify those who cause emissions and are responsible for their action once a carbon tax passes.
 
-
+There are so many more uses of machine learning towards climate change and environmental issues. It has become a significant data driven tool that not only provides measurements of situations, but also holds individuals and corporations to acknowledge and be accountable for their actions. Above all, it helps nations to navigate the ways and climate solutions for a better future as well. 
