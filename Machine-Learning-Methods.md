@@ -1,2 +1,9 @@
 # Machine Learning Methods
-### Summary
+### by Camille Mercado
+
+***
+
+Summary
+
+
+***
