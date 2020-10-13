@@ -21,6 +21,3 @@ Not all learning methods can be categorized only between supervised and unsuperv
 
 ## Reinforcement Learning
 Reinforcement learning interacts with its environment by producing actions and discovers errors or rewards. Trial and error search and delayed reward are the most relevant characteristics of reinforcement learning. This method allows machines and software agents to automatically determine the ideal behavior within a specific context of the test in order maximize its performance. 
-
-***
-[Table of Contents](https://github.com/camillem98/IT115-Wiki-Assignment-Group3/wiki/Table-of-Contents)
