@@ -14,7 +14,7 @@ There are two main types of supervised learning methods: **Classification **invo
 ### Unsupervised Learning
 Unsupervised learning describes a class of problems that involves using a model to describe or extract relationships in data. In compared to supervised learning, unsupervised learning operates upon only the input data without outputs or target variables. Unsupervised learning does not have anyone correcting the model, as in the case of supervised.
 
-There are four types of unsupervised learning: **Clustering **involves finding groups in data, **Density Estimation** which summarizes the distribution of data, **Visualization **involves creating plots of data, and **Projection **that involves creating lower-dimensional representations of data.
+There are four types of unsupervised learning: **Clustering ** involves finding groups in data, **Density Estimation**which summarizes the distribution of data, **Visualization**involves creating plots of data, and **Projection**involves creating lower-dimensional representations of data.
 
 ### Semi-Supervised Learning
 Not all learning methods can be categorized only between supervised and unsupervised, there have been many cases of hybrids appearing within each field of study. Semi-supervised learning involves somewhere between supervised and unsupervised learning since they use both labeled and unlabeled data for training – typically a small amount of labeled data and a large amount of unlabeled data. The goal for this method is to make effective use of all of the available data in the study.
