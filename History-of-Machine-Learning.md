@@ -1,3 +1,4 @@
+# Rich Jensen
 
 The roots of what we now know as Machine Learning follow a path from philosophical reflections on periodic problem solving in the 18th Century. Part mathematics, part psychology, part logic, many sources cite Thomas Bayes as the original source of the fundamental predictive and problem-solving techniques that remain central to the discipline today. Though not published in his lifetime, An Essay toward solving a Problem in the Doctrine of Chances was read into the record of the Royal Society by his advocate Richard Price shortly after his death.  From this work we receive a theorem and recursive method of estimating probabilities in sequence known as ‘Bayes Inferences’.
 
