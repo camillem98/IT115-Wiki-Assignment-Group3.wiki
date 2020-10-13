@@ -1,5 +1,5 @@
 # Welcome to the IT115 Machine Learning Wiki by Group 3
-### Group 3: Rich Jensen, Camille Mercado, Gift Homsaen, Hien Nguyen, Christopher Yip
+### Group 3: Rich Jensen, Gift Homsaen, Camille Mercado, Hien Nguyen, Christopher Yip
 
 ## Summary
 
